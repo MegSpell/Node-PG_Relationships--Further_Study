@@ -1,0 +1,95 @@
+Meg@MacBook-Pro Node-PG-Relationships_Further-Study % npm test
+
+> test
+> jest --coverage
+
+ PASS  tests/companies.test.js
+  ● Console
+
+    console.error
+      Error: Company not found
+          at /Users/Meg/SPRINGBOARD/Node-PG-Relationships_Further-Study/routes/companies.js:98:13
+          at processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+      10 |     this.message = message;
+      11 |     this.status = status;
+    > 12 |     console.error(this.stack);
+         |             ^
+      13 |   }
+      14 | }
+      15 |
+
+      at new error (expressError.js:12:13)
+      at routes/companies.js:98:13
+
+ PASS  tests/industries.test.js
+ PASS  tests/invoices.test.js
+  ● Console
+
+    console.error
+      Error: Invoice not found
+          at /Users/Meg/SPRINGBOARD/Node-PG-Relationships_Further-Study/routes/invoices.js:40:13
+          at processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+      10 |     this.message = message;
+      11 |     this.status = status;
+    > 12 |     console.error(this.stack);
+         |             ^
+      13 |   }
+      14 | }
+      15 |
+
+      at new error (expressError.js:12:13)
+      at routes/invoices.js:40:13
+
+    console.error
+      Error: Invoice not found
+          at /Users/Meg/SPRINGBOARD/Node-PG-Relationships_Further-Study/routes/invoices.js:129:13
+          at processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+      10 |     this.message = message;
+      11 |     this.status = status;
+    > 12 |     console.error(this.stack);
+         |             ^
+      13 |   }
+      14 | }
+      15 |
+
+      at new error (expressError.js:12:13)
+      at routes/invoices.js:129:13
+
+    console.error
+      Error: Invoice not found
+          at /Users/Meg/SPRINGBOARD/Node-PG-Relationships_Further-Study/routes/invoices.js:175:13
+          at processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+      10 |     this.message = message;
+      11 |     this.status = status;
+    > 12 |     console.error(this.stack);
+         |             ^
+      13 |   }
+      14 | }
+      15 |
+
+      at new error (expressError.js:12:13)
+      at routes/invoices.js:175:13
+
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   93.75 |    94.11 |   88.88 |   94.23 |                   
+ ..._Further-Study |    92.3 |       50 |   66.66 |    92.3 |                   
+  app.js           |   88.23 |       50 |      50 |   88.23 | 25-26             
+  db.js            |     100 |      100 |     100 |     100 |                   
+  expressError.js  |     100 |      100 |     100 |     100 |                   
+ ...r-Study/routes |   94.02 |    96.87 |   93.33 |   94.61 |                   
+  companies.js     |      90 |      100 |   85.71 |   91.66 | 17,167,195,218    
+  industries.js    |   97.05 |    91.66 |     100 |   96.87 | 26                
+  invoices.js      |      96 |      100 |     100 |      96 | 16,80             
+-------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 3 passed, 3 total
+Tests:       27 passed, 27 total
+Snapshots:   0 total
+Time:        0.696 s, estimated 1 s
+Ran all test suites.
